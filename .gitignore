@@ -1,0 +1,13 @@
+# Dependencies
+**/node_modules
+
+# Next.js build
+**/.next
+
+# Environment files
+**/.env
+**/.env.local
+
+# Build folders
+**/dist
+**/build
