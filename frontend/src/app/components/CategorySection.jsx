@@ -90,7 +90,7 @@ useEffect(() => {
 }, []);
 
   return (
-    <section className="bg-[#fafafa] py-6 sm:py-10">
+    <section className="py-6 sm:py-10">
       <div className="max-w-[1400px] mx-auto px-4">
         <div className="flex justify-center">
                  <div className="inline-flex flex-col items-center mb-10 sm:mb-16">

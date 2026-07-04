@@ -97,7 +97,7 @@ export default function ProductSection() {
   const visibleProducts = showAll ? products : products.slice(0, 4);
 
   return (
-    <section className="bg-[#fafafa] py-12">
+    <section className="py-12">
       <div className="max-w-[1400px] mx-auto px-4">
         {/* Heading */}
         <div className="flex justify-center mb-12">
@@ -174,7 +174,6 @@ export default function ProductSection() {
                   className="
                     absolute
                     top-2
-                    left-2
                     bg-red-600
                     text-white
                     text-[10px]
@@ -201,7 +200,7 @@ export default function ProductSection() {
                     h-8
                     w-8
                     rounded-full
-                    bg-white/80
+                    bg-white/40
                     flex
                     items-center
                     justify-center
@@ -210,7 +209,7 @@ export default function ProductSection() {
                   `}
                 >
                  <Image 
-                   src={ wishlist[product.productId] ? ICONS.wishlist_red : ICONS.wishlist}
+                   src={ wishlist[product.productId] ? ICONS.wishlist_red : LOGOS.wishlist}
                    alt="wishlist"
                    width={18}
                    height={18}
