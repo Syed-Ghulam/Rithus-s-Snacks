@@ -47,7 +47,7 @@ export default function Features(){
                 {icons.map((icon,index) => (
                     
                  <div key={icon.id} 
-                   className={`flex flex-col items-center text-center
+                   className={`group flex flex-col items-center text-center cursor-pointer
                       ${index === icons.length-1 ? "col-span-2 justify-self-center lg:col-span-1 lg:justify-self-auto" : ""}
                     `} 
                    
@@ -57,14 +57,14 @@ export default function Features(){
                        alt="icon"
                        width={40}
                        height={40}
-                       className="w-9 h-9 md:w-10 md:h-10"
+                       className="w-9 h-9 md:w-10 md:h-10 transition-all duration-300 group-hover:scale-110"
                     />
 
-                    <p className="mt-3 font-semibold text-[18px] leading-tight">
+                    <p className="mt-3 font-semibold text-[18px] leading-tight transition-colors duration-300 group-hover:text-[#6B2F1D]">
                         {icon.name}
                     </p>
 
-                    <p className="mt-1 text-[14px] header-font text-[#4B1E1E]">
+                    <p className="mt-1 text-[14px] header-font text-[#4B1E1E] transition-opacity duration-300 group-hover:opacity-80">
                         {icon.footer}
                     </p>
                 </div>

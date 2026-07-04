@@ -82,9 +82,11 @@ export default function Pledge() {
                         <div
                         key={pledge.id}
                         className="
+                            group
                             flex
                             flex-col
                             items-center
+                            cursor-pointer
                         "
                         >
                             <Image
@@ -97,18 +99,25 @@ export default function Pledge() {
                                 sm:w-[120px]
                                 md:w-[140px]
                                 h-auto
+                                transition-all
+                                duration-300
+                                group-hover:scale-105
+                                group-hover:-translate-y-2
                             "
                             />
 
                         {/* Text */}
                         <p
                             className="
-                            mt-1
-                            text-center
-                            text-sm
-                            md:text-base
-                            font-medium
-                            "
+                                mt-1
+                                text-center
+                                text-sm
+                                md:text-base
+                                font-medium
+                                transition-colors
+                                duration-300
+                                group-hover:text-[#6B2F1D]
+                              "
                         >
                             {pledge.name}
                         </p>

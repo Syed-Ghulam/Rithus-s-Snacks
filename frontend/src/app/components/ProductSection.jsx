@@ -150,7 +150,9 @@ export default function ProductSection() {
                 : product.price100g;
 
          return (
-            <div key={product.productId}>
+            <div key={product.productId} 
+                 className="group transition-all duration-300"
+            >
               {/* Product Image */}
               <div className="relative overflow-hidden">
                 <Image
@@ -165,7 +167,7 @@ export default function ProductSection() {
                     object-cover
                     transition-transform
                     duration-300
-                    hover:scale-105
+                    group-hover:scale-105
                   "
                 />
 
@@ -205,6 +207,9 @@ export default function ProductSection() {
                     items-center
                     justify-center
                     cursor-pointer
+                    hover:scale-110
+                    transition-transform
+                    duration-300
                    
                   `}
                 >
@@ -229,6 +234,9 @@ export default function ProductSection() {
                     leading-[22px]
                     max-w-[140px]
                     min-h-[40px]
+                    transition-colors
+                    duration-300
+                    group-hover:text-[#6B2F1D]
                   "
                 >
                   {product.productName}
@@ -244,7 +252,7 @@ export default function ProductSection() {
                     }))
                   }
                   className={`px-2 py-[2px] text-[10px] font-medium
-                    border cursor-pointer transition-colors ${
+                    border cursor-pointer transition-all duration-300 hover:scale-105 ${
                       activeWeight === "50g" 
                       ? "bg-[#6B2F1D] text-white border-[#6B2F1D]"
                       : "bg-white text-[#6B2F1D] border-[#6B2F1D]"  
@@ -267,7 +275,9 @@ export default function ProductSection() {
                       font-medium
                       border
                       cursor-pointer
-                      transition-colors
+                      transition-all
+                      duration-300
+                      hover:scale-105
                       ${
                         activeWeight === "100g"
                           ? "bg-[#6B2F1D] text-white border-[#6B2F1D]"
@@ -310,7 +320,9 @@ export default function ProductSection() {
                   font-semibold
                   text-sm
                   hover:bg-[#e7b208]
-                  transition-colors
+                  hover:scale-105
+                  transition-all
+                  duration-300
                   cursor-pointer
                 "
               >
@@ -327,7 +339,7 @@ export default function ProductSection() {
               setShowAll(!showAll)
              }
              className="flex items-center gap-2 bg-[#6B2F1D] text-white px-8
-                     py-3 rounded-full text-sm cursor-pointer hover:bg-[#5a2518] transition-colors"
+                     py-3 rounded-full text-sm cursor-pointer hover:bg-[#5a2518] hover:scale-105 duration-300 transition-all"
           >
             <Image
                src={ICONS.view_all}

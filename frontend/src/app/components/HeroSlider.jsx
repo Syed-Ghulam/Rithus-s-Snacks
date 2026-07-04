@@ -26,7 +26,11 @@ export default function HeroSlider() {
 
         <button
           onClick={prevSlide}
-          className="absolute left-1 sm:left-2 md:left-4 lg:left-6 top-1/2 -translate-y-1/2 z-10 cursor-pointer "
+          className="absolute left-1 sm:left-2 md:left-4 lg:left-6 top-1/2 -translate-y-1/2 z-10 cursor-pointer
+              hover:scale-110
+              transition-transform
+              duration-300
+            "
         >
            <Image
              src={ICONS.leftButton}
@@ -48,7 +52,11 @@ export default function HeroSlider() {
 
         <button
            onClick={nextSlide}
-           className="absolute right-1 sm:right-2 md:right-4 lg:right-6 top-1/2 -translate-y-1/2 z-10 cursor-pointer"
+           className="absolute right-1 sm:right-2 md:right-4 lg:right-6 top-1/2 -translate-y-1/2 z-10 cursor-pointer
+              hover:scale-110
+              transition-transform
+              duration-300
+            "
          >
           <Image
             src={ICONS.leftButton}

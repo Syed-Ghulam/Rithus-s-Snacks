@@ -64,7 +64,15 @@ export default function Feedback() {
 
                 {reviews.map((review) => (
                     <div key={review.id}
-                         className={`min-w-full snap-center p-4 ${review.bg} lg:min-w-0`}>
+                         className={`group min-w-full snap-center p-4 ${review.bg} lg:min-w-0
+                            lg:min-w-0
+                            cursor-pointer
+                            transition-all
+                            duration-300
+                            hover:-translate-y-2
+                            hover:shadow-xl
+                          `}
+                        >
 
                         <div className="flex items-center gap-4" >
 
@@ -73,12 +81,21 @@ export default function Feedback() {
                               src={review.image}
                               alt="image"
                               fill
-                              className="bg-white rounded-full object-cover"
+                              className="bg-white rounded-full object-cover
+                                    transition-transform
+                                    duration-300
+                                    group-hover:scale-105
+                                 "
                             />
                             </div>
                             <div className="flex-col pl-3">
 
-                            <h6 className="font-semibold text-[#642A1E] text-lg">
+                            <h6 className="font-semibold text-[#642A1E] text-lg
+                                    transition-colors
+                                    duration-300
+                                    group-hover:text-[#4B1E1E]
+                                "
+                                >
                                 {review.name}
                             </h6>
 

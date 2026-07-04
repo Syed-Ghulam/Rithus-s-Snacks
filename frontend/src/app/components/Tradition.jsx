@@ -75,7 +75,7 @@ export default function Tradition(){
                                alt={images[0].name}
                                width={500}
                                height={300}
-                               className="w-full h-auto"
+                               className="w-full h-auto transition-all duration-300 hover:scale-[1.02]"
                             />
                         
                             <Image
@@ -83,7 +83,7 @@ export default function Tradition(){
                                alt={images[1].name}
                                width={500}
                                height={300}
-                               className="w-full h-auto"
+                               className="w-full h-auto transition-all duration-300 hover:scale-[1.02]"
                             />
                         
                     </div>
@@ -94,7 +94,7 @@ export default function Tradition(){
                            alt={images[2].name}
                            width={610}
                            height={600}
-                           className="w-full h-auto"
+                           className="w-full h-auto transition-all duration-300 hover:scale-[1.02]"
                         />
 
                     </div>
@@ -106,7 +106,7 @@ export default function Tradition(){
                               alt={images[3].name}
                               width={220}
                               height={210}
-                              className="w-full h-auto"
+                              className="w-full h-auto transition-all duration-300 hover:scale-[1.02]"
                             />
 
 
@@ -116,7 +116,7 @@ export default function Tradition(){
                               alt={images[4].name}
                               width={220}
                               height={210}
-                              className="w-full h-auto"
+                              className="w-full h-auto transition-all duration-300 hover:scale-[1.02]"
                             />
                   
 
@@ -126,7 +126,7 @@ export default function Tradition(){
                               alt={images[5].name}
                               width={220}
                               height={210}
-                              className="w-full h-auto"
+                              className="w-full h-auto transition-all duration-300 hover:scale-[1.02]"
                             />
                       </div>
                     </div>

@@ -57,17 +57,27 @@ export default function Footer(){
                 {contacts.map((contact) => (
                     <div
                        key={contact.id}
-                       className="bg-white shadow-md py-8 px-6 h-[150px] flex flex-col
-                           items-center justify-center"
+                       className="group bg-white shadow-md py-8 px-6 h-[150px] flex flex-col
+                           items-center justify-center cursor-pointer transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
                     >
                         <Image
                            src={contact.icon}
                            alt="icon image"
                            width={40}
                            height={40}
+                           className="
+                            transition-transform
+                            duration-300
+                            group-hover:scale-110
+                          "
                         />
 
-                        <h6 className="mt-3 text-[20px] font-semibold">
+                        <h6 className="mt-3 text-[20px] font-semibold
+                                    transition-colors
+                                    duration-300
+                                    group-hover:text-[#6B2F1D]
+                                "
+                        >
                             {contact.title}
                         </h6>
 
@@ -92,11 +102,41 @@ export default function Footer(){
                             </h3>
 
                             <ul className="space-y-3 text-gray-200 header-font">
-                                <li>Track My Order</li>
-                                <li>Terms & Condition</li>
-                                <li>Privacy Policy</li>
-                                <li>Return & Refund Policy</li>
-                                <li>FAQ's</li>
+                                <li className="
+                                        cursor-pointer
+                                        transition-colors
+                                        duration-300
+                                        hover:text-white
+                                    "
+                                    >Track My Order</li>
+                                <li className="
+                                        cursor-pointer
+                                        transition-colors
+                                        duration-300
+                                        hover:text-white
+                                    ">
+                                        Terms & Condition</li>
+                                <li className="
+                                        cursor-pointer
+                                        transition-colors
+                                        duration-300
+                                        hover:text-white
+                                    ">
+                                        Privacy Policy</li>
+                                <li className="
+                                    cursor-pointer
+                                    transition-colors
+                                    duration-300
+                                    hover:text-white
+                                ">
+                                    Return & Refund Policy</li>
+                                <li className="
+                                    cursor-pointer
+                                    transition-colors
+                                    duration-300
+                                    hover:text-white
+                                ">
+                                    FAQ's</li>
                             </ul>
                         </div>
 
@@ -106,11 +146,41 @@ export default function Footer(){
                             </h3>
 
                             <ul className="space-y-3 text-gray-200 header-font">
-                                <li>Shop All</li>
-                                <li>Our Snacks</li>
-                                <li>Festive Gifting</li>
-                                <li>Bulk Order</li>
-                                <li>About Us</li>
+                                <li className="
+                                        cursor-pointer
+                                        transition-colors
+                                        duration-300
+                                        hover:text-white
+                                    ">
+                                        Shop All</li>
+                                <li className="
+                                            cursor-pointer
+                                            transition-colors
+                                            duration-300
+                                            hover:text-white
+                                        ">
+                                            Our Snacks</li>
+                                <li className="
+                                        cursor-pointer
+                                        transition-colors
+                                        duration-300
+                                        hover:text-white
+                                    ">
+                                        Festive Gifting</li>
+                                <li className="
+                                        cursor-pointer
+                                        transition-colors
+                                        duration-300
+                                        hover:text-white
+                                    ">
+                                        Bulk Order</li>
+                                <li className="
+                                    cursor-pointer
+                                    transition-colors
+                                    duration-300
+                                    hover:text-white
+                                ">
+                                    About Us</li>
                             </ul>
                         </div>
 
@@ -124,7 +194,7 @@ export default function Footer(){
                             </p>
 
                             <div className="mt-8 border-b border-gray-300 flex items-center pb-3 header-font
-                                   max-w-[300px] lg:max-w-none"
+                                   max-w-[300px] lg:max-w-none transition-colors duration-300 hover:border-white"
                                 >
                                 <input
                                 type="email"
@@ -148,14 +218,24 @@ export default function Footer(){
  
                             <div className="flex mt-7 gap-5">
                              
-                             {icons.map((icon) => (
-
+                             {icons.map((icon,index) => (
+                              <div 
+                                key={index}
+                                className="
+                                    cursor-pointer
+                                    transition-transform
+                                    duration-300
+                                    hover:scale-110
+                                    hover:-translate-y-1
+                                ">
                                 <Image 
+                                
                                 src={icon.icon}
                                 alt={icon.name}
                                 width={30}
                                 height={30}
                                 />
+                                </div>
 
                               ))}
                                 
@@ -169,10 +249,15 @@ export default function Footer(){
                                 alt="logo"
                                 width={90}
                                 height={90}
+                                className="
+                                    transition-transform
+                                    duration-300
+                                    hover:scale-105
+                                    "
                             />
                             </div>
 
-                            <h3 className="text-xl lg:text-2xl font-semibold mt-5 text-center lg:text-left">
+                            <h3 className="text-xl lg:text-2xl font-semibold mt-5 text-center">
                                 Rithanya Food Products and Exports
                             </h3>
                             <div className="flex gap-2 mt-4 justify-center lg:justify-start">

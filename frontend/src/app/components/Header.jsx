@@ -21,7 +21,9 @@ export default function Header() {
             width={100}
             height={100}
             priority
-            className="w-[55px] sm:w-[65px] md:w-[80px]"
+            className="w-[55px] sm:w-[65px] md:w-[80px]
+                    hover:scale-105 transition-transform duration-300
+            "
           />
 
           {/* Mobile Title */}
@@ -31,7 +33,9 @@ export default function Header() {
             width={120}
             height={40}
             priority
-            className="block md:hidden w-[95px] sm:w-[120px]"
+            className="block md:hidden w-[95px] sm:w-[120px]
+                  hover:scale-105 transition-transform duration-300
+            "
             />
 
           {/* Desktop Title */}
@@ -41,7 +45,9 @@ export default function Header() {
             width={150}
             height={60}
             priority
-            className="hidden md:block"
+            className="hidden md:block
+                hover:scale-105 transition-transform duration-300
+            "
           />
         </div>
 
@@ -65,7 +71,12 @@ export default function Header() {
         {/* Right Section */}
         <div className="flex items-center gap-2 sm:gap-3 md:gap-5">
 
-          <button className="cursor-pointer">
+          <button className="
+                cursor-pointer
+                hover:scale-110
+                transition-transform
+                duration-300
+              ">
             <Image
               src={ICONS.search}
               alt="search"
@@ -75,7 +86,12 @@ export default function Header() {
             />
           </button>
 
-          <button className="cursor-pointer">
+          <button className="
+                cursor-pointer
+                hover:scale-110
+                transition-transform
+                duration-300
+              ">
             <Image
               src={ICONS.user}
               alt="user"
@@ -85,7 +101,12 @@ export default function Header() {
             />
           </button>
 
-          <button className="cursor-pointer">
+          <button className="
+                cursor-pointer
+                hover:scale-110
+                transition-transform
+                duration-300
+              ">
             <Image
               src={ICONS.wishlist}
               alt="wishlist"
@@ -95,7 +116,12 @@ export default function Header() {
             />
           </button>
 
-          <button className="cursor-pointer">
+          <button className="
+                cursor-pointer
+                hover:scale-110
+                transition-transform
+                duration-300
+              ">
             <Image
               src={ICONS.cart}
               alt="cart"
@@ -107,7 +133,13 @@ export default function Header() {
 
           {/* Hamburger */}
           <button
-            className="lg:hidden cursor-pointer"
+            className="
+                lg:hidden
+                cursor-pointer
+                hover:scale-110
+                transition-transform
+                duration-300
+              "
             onClick={() => setIsOpen(!isOpen)}
           >
             <Image 

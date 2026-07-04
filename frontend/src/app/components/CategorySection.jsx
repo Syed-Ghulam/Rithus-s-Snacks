@@ -137,8 +137,11 @@ useEffect(() => {
                 positionRef.current =0;
               }
             }}
-            className="h-7 w-7 md:h-8 md:w-8 rounded flex items-center justify-center shrink-0 cursor-pointer"
-
+            className="h-7 w-7 md:h-8 md:w-8 rounded flex items-center justify-center shrink-0 cursor-pointer
+                hover:scale-110
+                transition-transform
+                duration-300
+              "
           >
             <Image 
               src={ICONS.rightButton}
@@ -158,19 +161,30 @@ useEffect(() => {
               {sliderCategories.map((category, index) => (
                  <div 
                    key={index}
-                   className="flex flex-col items-center shrink-0"
+                   className=" group flex flex-col items-center shrink-0 cursor-pointer"
                  >
-                   <div className="h-20 w-20 sm:h-24 sm:w-24 md:h-28 md:w-28 lg:h-36 lg:w-36 rounded-full overflow-hidden">
+                   <div className="h-20 w-20 sm:h-24 sm:w-24 md:h-28 md:w-28 lg:h-36 lg:w-36 rounded-full overflow-hidden
+                          transition-all
+                          duration-300
+                          group-hover:shadow-xl
+                          group-hover:-translate-y-2
+                        "
+                   >
                       <Image 
                         src={category.image}
                         alt={category.name}
                         width={140}
                         height={140}
-                        className="object-contain"
+                        className="object-contain transition-transform duration-300 group-hover:scale-110"
                       />
                    </div>
 
-                   <p className="mt-3 text-center text-xs sm:text-sm md:text-base font-medium">
+                   <p className="mt-3 text-center text-xs sm:text-sm md:text-base font-medium
+                            transition-colors
+                            duration-300
+                            group-hover:text-[#8B4513]
+                         "
+                   >
                     {category.name}
                    </p>
                  </div>
@@ -183,7 +197,11 @@ useEffect(() => {
             onClick={()=> {
               positionRef.current += 200;
             }}
-            className="h-8 w-8 rounded flex items-center justify-center shrink-0 cursor-pointer"
+            className="h-8 w-8 rounded flex items-center justify-center shrink-0 cursor-pointer
+                hover:scale-110
+                transition-transform
+                duration-300
+              "
           >
             <Image 
               src={ICONS.rightButton}
